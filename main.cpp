@@ -72,29 +72,29 @@ int main() {
                 cout << "Введите сторону a: ";
                 cin >> a;
                 double res = equilateralArea(a);
-                if (res >= 0) cout << "Площадь треугольника: " << res << "\n";
+                if (res >= 0) cout << "Площадь треугольника: " << res << " кв. ед.\n";
                 break;
             }
             case 2: {
                 cout << "Введите сторону a: ";
                 cin >> a;
                 double res = equilateralPerimeter(a);
-                if (res >= 0) cout << "Периметр треугольника: " << res << "\n";
+                if (res >= 0) cout << "Периметр треугольника: " << res << " ед.\n";
                 break;
             }
             case 3: {
                 cout << "Введите сторону a: ";
                 cin >> a;
                 double res = equilateralHeight(a);
-                if (res >= 0) cout << "Высота треугольника: " << res << "\n";
+                if (res >= 0) cout << "Высота треугольника: " << res << " ед.\n";
                 break;
             }
                 double res = parallelogramArea(a, h);
-                if (res >= 0) cout << "Площадь параллелограмма: " << res << "\n";
+                if (res >= 0) cout << "Площадь параллелограмма: " << res << " кв. ед.\n";
                 break;
                 cin >> a >> b;
                 double res = parallelogramPerimeter(a, b);
-                if (res >= 0) cout << "Периметр параллелограмма: " << res << "\n";
+                if (res >= 0) cout << "Периметр параллелограмма: " << res << " ед.\n";
                 cout << "Работа завершена.\n";
                 break;
             default:
