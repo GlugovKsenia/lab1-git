@@ -11,7 +11,7 @@ double equilateralArea(double a) {
     return (sqrt(3.0) / 4.0) * a * a;
 }
 
-// Это текст из ветки feature/conflict
+<<<<<<< HEAD >>>>>>>
 double equilateralPerimeter(double a) {
     return 3.0 * a;
 }
